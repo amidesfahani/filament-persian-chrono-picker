@@ -1,7 +1,7 @@
 MIT License
 
 Copyright (c) 2026 Amid Esfahani
-Portions copyright (c) Devletes (devletes/filament-chrono-picker)
+Copyright (c) Devletes
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
