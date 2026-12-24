@@ -26,5 +26,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # Filament 5 needs openspout 4, which has no fixed release for this advisory yet. These tests read no spreadsheets.
+      # Remove once Filament allows a fixed version.
+      - run: composer config --json policy.advisories.ignore-id '["PKSA-fzw3-cjhk-3239"]'
       - run: composer update --prefer-dist --no-interaction --no-progress
       - run: composer test
