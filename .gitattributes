@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.woff2 binary
+*.jpg   binary
+*.png   binary
+/.gitattributes export-ignore
+/.github         export-ignore
+/art             export-ignore
+/.gitignore     export-ignore
+/phpunit.xml    export-ignore
+/tests          export-ignore

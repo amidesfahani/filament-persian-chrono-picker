@@ -1,0 +1,37 @@
+/* The panel takes its direction from the picker's language, not the page's; the base draws its arrows for left-to-right. */
+.fi-persian-chrono .fi-chrono-calendar-nav-icon:dir(rtl) {
+    transform: scaleX(-1);
+}
+
+/* Hours stay to the left of minutes in Persian too. */
+.fi-persian-chrono .fi-chrono-readout {
+    direction: ltr;
+}
+
+/* The pickers and persianDate() columns and entries, whatever font the panel uses. */
+.fi-persian-chrono,
+.fi-persian-date {
+    font-family: Vazirmatn, var(--font-family, ui-sans-serif), sans-serif;
+}
+
+/* Vazirmatn's tabular digits stand too far apart in two-digit days. */
+.fi-persian-chrono [class*='fi-chrono-'] {
+    font-variant-numeric: normal;
+}
+
+/* A date starts with a digit, so on a left-to-right page its words would swap places without this. */
+.fi-persian-chrono .fi-chrono-display,
+.fi-persian-chrono .fi-chrono-range-half span,
+.fi-persian-chrono .fi-chrono-view span,
+.fi-persian-date {
+    unicode-bidi: plaintext;
+}
+
+/* Plaintext also moves the text to its own side; keep it on the page's. */
+.fi-persian-chrono .fi-chrono-display:dir(ltr) {
+    text-align: left;
+}
+
+.fi-persian-chrono .fi-chrono-display:dir(rtl) {
+    text-align: right;
+}
